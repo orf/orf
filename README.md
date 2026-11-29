@@ -1,5 +1,5 @@
 
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=orf&show_icons=true">
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=orf&rank_icon=github&include_all_commits=true&disable_animations=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=orf&rank_icon=github&include_all_commits=true&disable_animations=true&theme=light_github)
 
 Hello! :wave:
 
